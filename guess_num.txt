@@ -1,0 +1,17 @@
+1. Number Guessing Game
+
+Description:
+Computer generates a random number, user keeps guessing until correct.
+
+Concepts used:
+variables, data types
+loops (while)
+conditionals
+functions
+random module
+
+exception handling (invalid input)
+
+Extra ideas:
+Limit number of attempts
+Show “too high / too low”
